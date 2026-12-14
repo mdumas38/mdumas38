@@ -15,14 +15,13 @@ Before that, ten years across supply-chain, warehouse, and back-office finance s
 | [compass](https://github.com/mdumas38/compass) | Go CLI workflow engine — multi-step processes with explicit state transitions and structured execution logs |
 | [gate](https://github.com/mdumas38/gate) | Validation and boundary enforcement — check inputs, state transitions, and outputs before they propagate |
 | [warden](https://github.com/mdumas38/warden) | Invariant monitoring and bounded recovery — TTL and ownership checks, demotion instead of silent deletion |
-| [anthropic-kernel-exploration](https://github.com/mdumas38/anthropic-kernel-exploration) | Where low-level kernel optimization stops being the interesting part of the problem |
 
 The first three are v0 reference implementations of the guardrail patterns I reach for when putting agents near production systems.
 
 ### Elsewhere
 
 - [masondumas.dev](https://masondumas.dev) — selected work
-- [linkedin.com/in/masondumas](https://linkedin.com/in/masondumas)
+- [linkedin.com/in/mason-dumas](https://linkedin.com/in/mason-dumas/)
 - mdumas38@gmail.com
 
 **Stack:** Python · Go · SQL · TypeScript/Node · PostgreSQL · BigQuery · Kubernetes · AWS
