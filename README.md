@@ -1,27 +1,21 @@
-## Mason Dumas
+# Mason Dumas
 
-Forward-deployed engineer. I embed with the teams doing manual operational work, map the workflow end to end, and ship the automation that removes it.
+I build tools for the parts of work people keep doing by hand.
 
-Most recently I built an LLM tool-use triage engine for a support-to-engineering escalation path — a scoped tool registry over Loki, Aurora PostgreSQL, and S3, with per-workflow allowlists, typed inputs and outputs, and explicit uncertainty in every result. Investigation time for covered issue classes dropped from roughly 20–60 minutes to 5–15.
+### I built a newspaper I can write back to
 
-Before that, ten years across supply-chain, warehouse, and back-office finance systems: inventory state, order lifecycles, CRM-to-finance reconciliation, and the silent pipeline failures nobody notices until the numbers disagree.
+“How do I fill this out?” I wrote beside a chess puzzle on my e-ink tablet. The next morning, my paper explained that `e4` means a pawn moves to e4.
 
-**What I care about:** agent runs that stay reviewable. Bounded execution, audit trails, explicit uncertainty over confident guessing, and automation that survives contact with real operational mess.
+I built [The Paiper](https://masondumas.dev/#paiper) so my agents can read a question I write on one edition and answer it in the next.
 
-### Public work
+### A support ticket used to mean an hour of digging
 
-| Repo | What it is |
-|---|---|
-| [compass](https://github.com/mdumas38/compass) | Go CLI workflow engine — multi-step processes with explicit state transitions and structured execution logs |
-| [gate](https://github.com/mdumas38/gate) | Validation and boundary enforcement — check inputs, state transitions, and outputs before they propagate |
-| [warden](https://github.com/mdumas38/warden) | Invariant monitoring and bounded recovery — TTL and ownership checks, demotion instead of silent deletion |
+For one client, I built a tool that starts from a ticket, gathers evidence from the live system, and writes up what it found and where it is unsure. Investigation time went from about 60 minutes to 5 for three recurring ticket types, measured on real tickets. [See the work](https://masondumas.dev/).
 
-The first three are v0 reference implementations of the guardrail patterns I reach for when putting agents near production systems.
+### Code
 
-### Elsewhere
+- [Compass](https://github.com/mdumas38/compass) records a decision and why I made it.
+- [Gate](https://github.com/mdumas38/gate) checks a structured instruction before changing files.
+- [Warden](https://github.com/mdumas38/warden) monitors ownership and expiry for files.
 
-- [masondumas.dev](https://masondumas.dev) — selected work
-- [linkedin.com/in/mason-dumas](https://linkedin.com/in/mason-dumas/)
-- mdumas38@gmail.com
-
-**Stack:** Python · Go · SQL · TypeScript/Node · PostgreSQL · BigQuery · Kubernetes · AWS
+[More writing](https://masnificent.tech/) · [Email me](mailto:mdumas38@gmail.com) · [LinkedIn](https://linkedin.com/in/mason-dumas/)
